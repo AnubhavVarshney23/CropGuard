@@ -107,8 +107,10 @@ pytest tests/ -v
 
 ## Team
 
-Add the names of all team members here.
-
+Anubhav Varshney
+Anunay Misra
+Subham Chaudhary
+Khushanshu Parihar
 ## Disclaimer
 
 CropGuard provides AI-generated image classification and curated general guidance only.
