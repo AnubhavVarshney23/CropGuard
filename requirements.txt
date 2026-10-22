@@ -1,0 +1,11 @@
+# Core ML framework
+torch==2.14.1+cu132
+torchvision==0.29.1+cu132
+
+# Data handling
+numpy==2.4.1
+pandas==2.3.3
+Pillow==12.1.0
+
+# Testing
+pytest==9.1.1

@@ -1,0 +1,2 @@
+checkpoint_epoch,best_validation_macro_f1,test_loss,test_accuracy,test_macro_f1,test_weighted_f1,test_images
+3,0.9603107571601868,0.08770154968449016,0.9715895175116336,0.9636992045336209,0.9715861071330177,8166

@@ -1,0 +1,11 @@
+{
+    "checkpoint_epoch": 7,
+    "test_images": 2722,
+    "test_accuracy": 0.9871418074944893,
+    "macro_precision": 0.9845866192157124,
+    "macro_recall": 0.9868829893241056,
+    "macro_f1": 0.9856507569188864,
+    "weighted_f1": 0.9871653973339541,
+    "evaluation_seconds": 18.40766020000592,
+    "average_evaluation_ms_per_image": 6.76254966936294
+}

@@ -1,0 +1,44 @@
+{
+    "project": "CropGuard",
+    "model_architecture": "MobileNetV3",
+    "dataset": "PlantVillage",
+    "crop": "Tomato",
+    "num_classes": 10,
+    "class_names": [
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Spider_mites Two-spotted_spider_mite",
+        "Tomato___Target_Spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+    ],
+    "input_size": [
+        224,
+        224
+    ],
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "best_checkpoint": "D:\\CropGuard\\results\\mobilenetv3\\best_model.pth",
+    "test_metrics": {
+        "accuracy": 0.9871418074944893,
+        "macro_precision": 0.9845866192157124,
+        "macro_recall": 0.9868829893241056,
+        "macro_f1": 0.9856507569188864,
+        "weighted_f1": 0.9871653973339541
+    },
+    "created_at": "2026-10-22T01:36:20"
+}

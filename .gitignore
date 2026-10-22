@@ -1,5 +1,67 @@
-.env
-.venv/
+# ─── Python ───────────────────────────────────────────────────────────────────
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+*.spec
+
+# ─── Virtual environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env/
+ENV/
+
+# ─── Secrets / credentials ────────────────────────────────────────────────────
+.env
+*.env.*
+secrets.py
+credentials.json
+service_account*.json
+*.pem
+*.key
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Editor / OS artefacts ────────────────────────────────────────────────────
 .vscode/
+.idea/
+*.lnk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ─── Testing / coverage ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ─── Raw dataset (too large for Git) ──────────────────────────────────────────
+# Full PlantVillage archive – 2.4 GB, excluded intentionally.
+# Store locally or use a data registry (DVC / Kaggle).
+PlantVillage-Dataset-master/
+data/raw/*
+!data/raw/.gitkeep
+
+# ─── Large auto-generated manifests (full-dataset CSVs) ───────────────────────
+# These are re-generated from the raw dataset; colour-only manifests ARE tracked.
+data/manifests/
+
+# ─── Temporary training outputs ───────────────────────────────────────────────
+# Intermediate checkpoints produced during long training runs.
+# The final best_model.pth IS tracked (6 MB, required for inference).
+results/mobilenetv3/checkpoints/
+*.tmp.pth
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
