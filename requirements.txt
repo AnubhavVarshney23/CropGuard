@@ -1,4 +1,6 @@
 # Core ML framework
+# CUDA wheels are hosted on PyTorch's package index rather than the default PyPI index.
+--extra-index-url https://download.pytorch.org/whl/cu132
 torch==2.14.1+cu132
 torchvision==0.29.1+cu132
 
@@ -9,3 +11,8 @@ Pillow==12.1.0
 
 # Testing
 pytest==9.1.1
+
+# API
+fastapi>=0.115,<1.0
+python-multipart>=0.0.9
+uvicorn[standard]>=0.30,<1.0
