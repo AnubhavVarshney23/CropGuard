@@ -36,6 +36,7 @@ CropGuard is an AI-powered system that detects tomato leaf diseases from photogr
 ```
 CropGuard/
 ├── src/
+│   ├── main.py               # FastAPI application (/health and /predict)
 │   ├── model_predictor.py   # Inference pipeline (load model → predict → top-k)
 │   └── advisory.py          # Advisory knowledge base lookup
 ├── tests/
@@ -76,6 +77,20 @@ pip install -r requirements.txt
 
 > GPU (CUDA 13.2) builds of PyTorch are pinned. For CPU-only, replace with the
 > appropriate CPU index from [pytorch.org](https://pytorch.org/get-started/locally/).
+
+### Run the API
+
+```bash
+python -m uvicorn src.main:app --reload
+```
+
+Open `http://127.0.0.1:8000/docs` to try the API. `GET /` confirms the service
+is running, `GET /health` reports whether the trained checkpoint is available,
+and `POST /predict` accepts an image in the `file` form field (up to 10 MB).
+The prediction response includes the top three classes and advisory guidance.
+When confidence is below the configured threshold, the response is marked
+`uncertain` and no disease is asserted. The trained checkpoint at
+`results/mobilenetv3/best_model.pth` must be present for predictions.
 
 ### 2. Run inference
 
