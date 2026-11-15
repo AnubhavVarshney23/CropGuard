@@ -1,0 +1,92 @@
+{
+  "Tomato___Bacterial_spot": {
+    "name": "Bacterial Spot",
+    "summary": "A bacterial disease that may cause dark, water-soaked leaf spots.",
+    "actions": [
+      "Avoid working with wet plants and reduce leaf wetness.",
+      "Avoid overhead irrigation where practical.",
+      "Remove badly affected plant debris using appropriate hygiene."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "name": "Early Blight",
+    "summary": "May cause brown spots, often with concentric rings, on older leaves.",
+    "actions": [
+      "Inspect older leaves for spreading spots.",
+      "Remove affected plant debris and avoid splashing soil onto leaves.",
+      "Use crop rotation and maintain suitable plant spacing."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "name": "Late Blight",
+    "summary": "Can spread rapidly in cool, humid conditions and may cause water-soaked lesions.",
+    "actions": [
+      "Inspect plants promptly, especially after prolonged wet weather.",
+      "Avoid prolonged leaf wetness where possible.",
+      "Seek local agricultural expert advice promptly if late blight is suspected."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "name": "Leaf Mold",
+    "summary": "Often associated with humid conditions and may produce pale areas above leaves.",
+    "actions": [
+      "Improve airflow around plants where practical.",
+      "Avoid excessive humidity and prolonged leaf wetness.",
+      "Remove affected plant debris and monitor nearby plants."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "name": "Septoria Leaf Spot",
+    "summary": "May cause small circular leaf spots with pale centers and darker margins.",
+    "actions": [
+      "Inspect leaves for characteristic spots.",
+      "Remove affected debris and avoid splashing water onto foliage.",
+      "Maintain spacing and rotate crops where practical."
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "name": "Two-Spotted Spider Mites",
+    "summary": "Mite feeding may cause fine pale stippling, yellowing, or webbing.",
+    "actions": [
+      "Inspect the undersides of leaves for mites and fine webbing.",
+      "Monitor whether damage is spreading across plants.",
+      "Ask a local agricultural expert about suitable integrated pest management options."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "name": "Target Spot",
+    "summary": "May cause brown leaf lesions that can develop concentric patterns.",
+    "actions": [
+      "Inspect affected leaves and check whether spots are spreading.",
+      "Reduce prolonged leaf wetness and improve airflow where practical.",
+      "Remove affected plant debris and monitor nearby plants."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "name": "Tomato Yellow Leaf Curl Virus",
+    "summary": "May cause upward leaf curling, yellowing, and stunted growth.",
+    "actions": [
+      "Inspect leaves and new growth for curling and yellowing.",
+      "Check for whiteflies, which can transmit this virus.",
+      "Seek local advice on vector management and handling severely affected plants."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "name": "Tomato Mosaic Virus",
+    "summary": "May cause mottled leaf colouring, distorted growth, or reduced plant vigour.",
+    "actions": [
+      "Avoid handling healthy plants immediately after affected plants.",
+      "Clean tools and hands appropriately between plants.",
+      "Seek expert advice on confirmation and safe removal of infected plants."
+    ]
+  },
+  "Tomato___healthy": {
+    "name": "Healthy Tomato Leaf",
+    "summary": "The model classified this image as healthy.",
+    "actions": [
+      "Continue routine monitoring for changes in leaves and plant growth.",
+      "Maintain suitable irrigation, nutrition, and field hygiene.",
+      "Recheck the plant if symptoms develop."
+    ]
+  }
+}
